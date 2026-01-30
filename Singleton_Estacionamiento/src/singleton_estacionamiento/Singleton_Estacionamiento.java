@@ -2,12 +2,9 @@ package singleton_estacionamiento;
 import java.util.Scanner;
 
 public class Singleton_Estacionamiento {
-
-    
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int op;
-       
         do{
             System.out.println("_______________________");
             System.out.println("Sistea de Parking");
